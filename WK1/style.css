@@ -1,0 +1,138 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+}
+.header {
+    display: flex;
+    justify-content: Space-between;
+    align-items: center;
+    /* padding: 20px,60px; */
+    /* margin: none; */
+    background-color: #e8e6f2;
+}
+
+#b1head{
+    background-color:#2601d4;
+    color: white;
+    border-width: 1px;
+    border-radius: 8px;
+    padding: 10px 19px;
+    font-weight: bolder;
+    font-size: 30px;
+    font-family: poppins, sans-serif;
+    margin: 10px;
+}
+#b2head{
+    background-color:#2b2bdd;
+    color: white;
+    border-width: 1px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bolder;
+    padding: 8px 19px;
+
+}
+.centre-links{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    color:#4e4d5d;
+    font-weight: bolder;
+    cursor: pointer;
+
+}
+
+
+.centre-links a{
+    text-decoration: none;
+    color:#4e4d5d;
+
+}
+.centre-links a:hover{
+    color: #3d3dff;
+}
+
+
+
+
+.content{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1px;
+    padding:1px;
+    margin:0;
+}
+
+.wordings h1{
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+.wordings h3{
+    color:#3718da;
+    font-size: 20px;
+}
+
+.wordings p{
+    color:#9992a2;
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.buttons h2 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.b1 button{
+    background-color: #2d00f7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.b2 h2{
+    color:#2807c6;
+}
+
+.b2 button{
+    background-color: transparent;
+    border-color: #493b91;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#final{
+    color:#242748;
+}
+
+
+.image{
+    margin-top: 100px;
+    flex:1;
+    position: relative;
+
+    max-width: 600px;
+}
+
+.image img{
+    padding-top: 100px;
+    width: 600px;
+    height: auto;
+
+
+}
+
+.image a{
+    font-weight: bolder;
+    color:black;
+    background-color: #ffffff;
+    justify-content: space-between;
+    border-radius: 300px;
+    border-color:#d8cbe6;
+}
